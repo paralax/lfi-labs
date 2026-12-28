@@ -41,4 +41,4 @@ https://github.com/AUDI-1/sqli-labs
 - https://www.imperva.com/docs/HII_Remote_and_Local_File_Inclusion_Vulnerabilities.pdf
 
 ## walkthrough
-- http://location-href.com/paralax-lfi-lab/ 
+- (DEAD) http://location-href.com/paralax-lfi-lab/ 
